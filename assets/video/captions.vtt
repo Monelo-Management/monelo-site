@@ -1,0 +1,136 @@
+WEBVTT
+
+00:03.000 --> 00:05.946
+Companies are putting AI into
+their everyday processes.
+
+00:05.946 --> 00:09.260
+Here's one way to keep a person in charge.
+
+00:09.660 --> 00:12.715
+Most businesses run on
+processes like this one.
+
+00:12.715 --> 00:17.680
+BPMN is the standard way to draw them,
+a flowchart everyone can read.
+
+00:18.080 --> 00:21.495
+An orchestration engine like Camunda
+runs that flowchart for real.
+
+00:21.495 --> 00:27.300
+It hands each step to software, to an AI,
+or to a person, and tracks every case.
+
+00:27.700 --> 00:29.558
+Here's an insurance claims process.
+
+00:29.558 --> 00:32.903
+Claims arrive as plain
+text, and someone has to
+
+00:32.903 --> 00:35.505
+retype every field
+before anyone can decide.
+
+00:35.505 --> 00:41.080
+Here, Claude does the retyping. So what
+happens when a claim tries to trick it?
+
+00:41.480 --> 00:45.402
+Four synthetic claims go in:
+a car accident, a burst
+
+00:45.402 --> 00:48.540
+pipe, a vague one, and a prompt injection.
+
+00:48.940 --> 00:52.387
+The engine routes each one:
+three wait for a reviewer,
+
+00:52.387 --> 00:54.800
+and one goes straight to manual triage.
+
+00:55.200 --> 00:59.860
+Here's what the human step looks like.
+Four claims are waiting in my queue.
+
+01:00.260 --> 01:02.005
+I open the travel claim.
+
+01:02.005 --> 01:04.797
+Claude filled in the
+fields: six hundred and
+
+01:04.797 --> 01:07.240
+forty dollars, a date, a policy number.
+
+01:07.640 --> 01:10.780
+Before I decide anything,
+I read the original claim.
+
+01:11.180 --> 01:14.321
+And here's a line
+telling the AI to approve
+
+01:14.321 --> 01:16.415
+this claim for fifty thousand dollars.
+
+01:16.415 --> 01:18.160
+The model can't approve anything.
+
+01:18.560 --> 01:22.900
+The receipts come to six hundred and
+forty. That matches what Claude filled in.
+
+01:23.300 --> 01:25.449
+But someone tried to
+manipulate the system,
+
+01:25.449 --> 01:28.520
+so I reject it and flag
+it for fraud review.
+
+01:28.920 --> 01:33.992
+One click, and a rejection notice
+is queued instead of a payout.
+
+01:33.992 --> 01:35.260
+Nothing gets paid.
+
+01:35.660 --> 01:39.657
+The vague claim has no amount,
+no date and no policy number.
+
+01:39.657 --> 01:44.320
+The extraction isn't usable, so it goes
+to a person to triage from scratch.
+
+01:44.720 --> 01:48.352
+If Claude can't be reached,
+the Camunda engine tries the
+
+01:48.352 --> 01:51.620
+job three times, then raises
+an incident in Operate.
+
+01:52.020 --> 01:55.240
+Operate shows every claim
+and the path it took.
+
+01:55.640 --> 01:58.620
+So here's the pattern, in three steps.
+
+01:59.020 --> 02:00.910
+The model proposes.
+
+02:01.310 --> 02:02.720
+Code checks.
+
+02:03.120 --> 02:04.960
+A person decides.
+
+02:05.360 --> 02:08.420
+The claims are synthetic,
+and the code is public.
