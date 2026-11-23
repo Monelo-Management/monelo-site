@@ -101,12 +101,12 @@
         </ul>
       </div>
       <figure class="plate">
-        <img src="/assets/img/power-markets/mae-t1.en.svg" width="720" height="300" alt="Chart: mean absolute error, month by month, of the day-ahead price forecast at the &quot;H Q&quot; zone, November 2025 to October 2026, for the B0 baseline and models M1 and M2. M1 stays below the baseline every month; M2 breaks away in January and February 2026. From the first replay of the held-out year, the result of record (run 20261120T233440Z-replay-8359cd)." loading="lazy">
+        <img src="/assets/img/power-markets/mae-t1.en.svg" width="720" height="300" alt="Chart: mean absolute error, month by month, of the day-ahead price forecast at the &quot;H Q&quot; zone, November 2025 to October 2026, for the B0 baseline and models M1 and M2. M1 stays below the baseline every month; M2's error rises above the baseline in January and February 2026. From the first replay of the held-out year, the result of record (run 20261120T233440Z-replay-8359cd)." loading="lazy">
       </figure>
       <div class="work-grid">
         <div>
           <h3>power-markets</h3>
-          <p>The price of electricity at the border between Québec and New York. power-markets forecasts and validates the hourly day-ahead and real-time price at the zone New York's grid operator (NYISO) names "H Q", and its congestion component, never using data that was not available at decision time. The plan, with the rule that decides whether a model is "better", was frozen before any replay of the held-out year, and the first replay is the result of record. The result: 3 of 10 model-target pairs beat their baseline, and no model beats the zero forecast of congestion. "No edge" is published as plainly as an edge would be. A monitor says when to stop trusting the forecast.</p>
+          <p>The price of electricity at the border between Québec and New York. power-markets forecasts and validates the hourly day-ahead and real-time price at the zone New York's grid operator (NYISO) names "H Q", and its congestion component, admitting a file only if it was archived at least 60 minutes before decision time. The plan, with the rule that decides whether a model is "better", was frozen before any replay of the held-out year, and the first replay is the result of record. The result: 3 of 10 model-target pairs beat their baseline, and no model beats the zero forecast of congestion. A result with no gain over the baseline is published as plainly as a gain would be. A monitor says when to stop trusting the forecast.</p>
           <div class="links">
             <a class="button" href="https://github.com/MrRolie/power-markets">The code on GitHub</a>
             <a href="https://github.com/MrRolie/power-markets/blob/main/docs/report/report.en.md">The report</a>
