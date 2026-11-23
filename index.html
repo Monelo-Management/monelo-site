@@ -87,17 +87,36 @@
       <div class="work-grid">
         <div>
           <h3>valiwatt</h3>
-          <p>Une prévision n’est utile que si on sait quand arrêter de s’y fier. valiwatt met à l’épreuve une prévision de la demande horaire d’électricité au Québec sur des mois qu’elle n’a jamais vus, mesure si ses fourchettes tiennent vraiment et surveille la dérive. Quand un contrôle se déclenche, il dit quoi faire et pourquoi; il ne modifie jamais le modèle de lui-même.</p>
+          <p>Une prévision n’est utile que si on sait quand arrêter de s’y fier. valiwatt met à l’épreuve une prévision de la demande horaire d’électricité au Québec sur des mois qu’elle n’a jamais vus, mesure si ses fourchettes tiennent vraiment et surveille la dérive. Quand un contrôle se déclenche, il dit quoi faire et pourquoi; il ne modifie jamais le modèle de lui-même. Pour 2025, une année gardée de côté jusque-là, l’erreur horaire du modèle est plus faible que celle de la version qu’il remplace.</p>
           <div class="links">
             <a class="button" href="https://github.com/MrRolie/valiwatt">Le code et les rapports sur GitHub</a>
             <a href="https://github.com/MrRolie/valiwatt/blob/main/docs/report/story.fr.md">La version courte du rapport</a>
           </div>
-          <p class="note">Encore candidat : les chiffres d’écart et de fourchette viennent des années qui ont servi à choisir le modèle, et le test final, sur une année gardée de côté jusque-là, reste à faire. Données de demande : données ouvertes d’Hydro-Québec (CC BY-NC 4.0), offertes à titre informatif et non officielles. Ni Hydro-Québec, ni Environnement et Changement climatique Canada, ni la NOAA, ni l’Iowa Environmental Mesonet n’ont produit, revu ou approuvé ce travail, et ce projet n’est affilié ni à la NOAA ni à l’Iowa Environmental Mesonet. Construit avec Claude Code sous ma direction.</p>
+          <p class="note">Les chiffres d’écart et de fourchette viennent des années qui ont servi à choisir le modèle. Les diapositives 13 et 14 datent d’avant le test sur 2025. Données de demande : données ouvertes d’Hydro-Québec (CC BY-NC 4.0), offertes à titre informatif et non officielles. Ni Hydro-Québec, ni Environnement et Changement climatique Canada, ni la NOAA, ni l’Iowa Environmental Mesonet n’ont produit, revu ou approuvé ce travail, et ce projet n’est affilié ni à la NOAA ni à l’Iowa Environmental Mesonet. Construit avec Claude Code sous ma direction.</p>
         </div>
         <ul class="facts">
           <li><span class="n">2,83 %</span><span class="l">d’écart moyen par heure, contre 4,42&nbsp;% pour la première version</span></li>
           <li><span class="n">90,3 %</span><span class="l">des heures dans sa fourchette à 90&nbsp;%</span></li>
           <li><span class="n">418 sur 418</span><span class="l">tests par fautes injectées réussis, sur des données synthétiques</span></li>
+        </ul>
+      </div>
+      <figure class="plate">
+        <img src="/assets/img/power-markets/mae-t1.fr.svg" width="720" height="300" alt="Graphique : erreur absolue moyenne, mois par mois, de la prévision du prix du marché du jour précédent à la zone « H Q », de novembre 2025 à octobre 2026, pour la référence B0 et les modèles M1 et M2. M1 reste sous la référence chaque mois; M2 décroche en janvier et février 2026. Tiré du premier rejeu de l’année réservée, celui qui fait foi (exécution 20261120T233440Z-replay-8359cd)." loading="lazy">
+      </figure>
+      <div class="work-grid">
+        <div>
+          <h3>power-markets</h3>
+          <p>Le prix de l’électricité à la frontière entre le Québec et New York. power-markets prévoit et valide le prix horaire du marché du jour précédent et du temps réel à la zone que l’opérateur du réseau de New York (NYISO) nomme « H Q », ainsi que sa composante de congestion, sans jamais utiliser une donnée qui n’était pas disponible au moment de la décision. Le plan, avec la règle qui décide qu’un modèle est « meilleur », a été figé avant tout rejeu de l’année réservée, et c’est le premier rejeu qui fait foi. Résultat : 3 paires modèle-cible sur 10 battent leur référence, et aucun modèle ne bat la prévision zéro de la congestion. « Pas d’avantage » est publié aussi clairement qu’un avantage l’aurait été. Un moniteur dit quand cesser de faire confiance à la prévision.</p>
+          <div class="links">
+            <a class="button" href="https://github.com/MrRolie/power-markets">Le code sur GitHub</a>
+            <a href="https://github.com/MrRolie/power-markets/blob/main/docs/report/report.fr.md">Le rapport</a>
+          </div>
+          <p class="note">Année réservée : novembre 2025 à octobre 2026. Un second rejeu, permis comme écart au plan, est montré à côté du premier dans le rapport. Données publiques de NYISO, non redistribuées. Construit avec Claude Code sous ma direction.</p>
+        </div>
+        <ul class="facts">
+          <li><span class="n">3 sur 10</span><span class="l">paires modèle-cible meilleures que leur référence sur l’année réservée</span></li>
+          <li><span class="n">0</span><span class="l">modèle meilleur que la prévision zéro de la congestion</span></li>
+          <li><span class="n">60 minutes</span><span class="l">d’avance exigée, au minimum, entre l’archivage d’un fichier et l’heure de décision</span></li>
         </ul>
       </div>
       <figure class="plate">
@@ -121,6 +140,28 @@
           <li><span class="n">1</span><span class="l">étape fait appel à un modèle d’IA; un code ordinaire et une personne font le reste</span></li>
           <li><span class="n">0</span><span class="l">approbation possible par le modèle</span></li>
           <li><span class="n">3</span><span class="l">issues testées de bout en bout, avec un substitut à l’étape d’IA : approuvée, refusée, confiée à une personne</span></li>
+        </ul>
+      </div>
+      <figure class="plate">
+        <video controls preload="none" playsinline poster="/assets/img/seen-before-poster.webp" width="1080" height="1350" aria-label="Vidéo de démonstration de seen-before, environ deux minutes vingt, texte à l’écran en anglais, musique sans narration">
+          <source src="/assets/video/seen-before-showcase.mp4" type="video/mp4">
+        </video>
+        <figcaption class="plate-cap">(vidéo en anglais)</figcaption>
+      </figure>
+      <div class="work-grid">
+        <div>
+          <h3>seen-before</h3>
+          <p>Avons-nous déjà vu ce problème? À un congrès sur l’IA, pour retrouver d’anciens signalements semblables à un nouveau, la solution proposée était d’entraîner un modèle sur les anciens. J’ai comparé cette approche à un agent d’IA qui cherche simplement dans les anciens signalements par mots-clés, autant de fois qu’il le faut, sur 124 vrais signalements GitHub de trois projets libres de Microsoft. L’agent a retrouvé le signalement antérieur un peu plus souvent, 71 fois contre 59. L’écart est mince : laissez de côté 30 questions qu’un robot avait déjà repérées, et il devient trop serré pour trancher. L’agent est aussi plus lent et coûte plus cher par réponse. Le projet est livré en module pour Claude Code et en GitHub Action, qui signale un nouveau problème déjà rapporté.</p>
+          <div class="links">
+            <a class="button" href="https://github.com/MrRolie/seen-before">Le code sur GitHub</a>
+            <a href="https://mrrolie.github.io/seen-before/showcase/" lang="en">La comparaison animée (en anglais)</a>
+          </div>
+          <p class="note">Une expérience avec un seul modèle (Claude Sonnet 5.5) et 124 questions. Musique de la vidéo : « Prism Tide » de Hartzmann sur Uppbeat, code de licence V9XRZ4P24VLWKLVH. Construit avec Claude Code sous ma direction.</p>
+        </div>
+        <ul class="facts">
+          <li><span class="n">71 contre 59</span><span class="l">fois où le bon signalement antérieur est nommé en premier, l’agent contre le modèle entraîné, sur 124</span></li>
+          <li><span class="n">66 747</span><span class="l">signalements GitHub dans l’archive fouillée</span></li>
+          <li><span class="n">12,2 s contre 4,2 s</span><span class="l">temps médian par réponse : l’agent est plus lent</span></li>
         </ul>
       </div>
     </div>

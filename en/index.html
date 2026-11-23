@@ -87,17 +87,36 @@
       <div class="work-grid">
         <div>
           <h3>valiwatt</h3>
-          <p>A forecast is only useful if you know when to stop trusting it. valiwatt tests a forecast of Québec's hourly electricity demand on months it never saw, measures whether its stated ranges really hold, and watches for drift. When a check trips, it says what to do and why; it never changes the model on its own.</p>
+          <p>A forecast is only useful if you know when to stop trusting it. valiwatt tests a forecast of Québec's hourly electricity demand on months it never saw, measures whether its stated ranges really hold, and watches for drift. When a check trips, it says what to do and why; it never changes the model on its own. On 2025, a year held back until then, the model's hourly error is lower than that of the version it replaces.</p>
           <div class="links">
             <a class="button" href="https://github.com/MrRolie/valiwatt">The code and reports on GitHub</a>
             <a href="https://github.com/MrRolie/valiwatt/blob/main/docs/report/story.en.md">The short version of the report</a>
           </div>
-          <p class="note">Still a candidate: the error and range figures come from the years used to choose the model, and the final test, on a year held back until then, is still pending. Demand data: Hydro-Québec open data (CC BY-NC 4.0), offered for information only and not official. Neither Hydro-Québec, Environment and Climate Change Canada, NOAA nor the Iowa Environmental Mesonet produced, reviewed or endorsed this work, and the project is affiliated with neither NOAA nor the Iowa Environmental Mesonet. Built with Claude Code under my direction.</p>
+          <p class="note">The error and range figures come from the years used to choose the model. Slides 13 and 14 date from before the 2025 test. Demand data: Hydro-Québec open data (CC BY-NC 4.0), offered for information only and not official. Neither Hydro-Québec, Environment and Climate Change Canada, NOAA nor the Iowa Environmental Mesonet produced, reviewed or endorsed this work, and the project is affiliated with neither NOAA nor the Iowa Environmental Mesonet. Built with Claude Code under my direction.</p>
         </div>
         <ul class="facts">
           <li><span class="n">2.83%</span><span class="l">average hourly error, against 4.42% for the first version</span></li>
           <li><span class="n">90.3%</span><span class="l">of hours inside its 90% range</span></li>
           <li><span class="n">418 of 418</span><span class="l">fault tests passed, on synthetic data</span></li>
+        </ul>
+      </div>
+      <figure class="plate">
+        <img src="/assets/img/power-markets/mae-t1.en.svg" width="720" height="300" alt="Chart: mean absolute error, month by month, of the day-ahead price forecast at the &quot;H Q&quot; zone, November 2025 to October 2026, for the B0 baseline and models M1 and M2. M1 stays below the baseline every month; M2 breaks away in January and February 2026. From the first replay of the held-out year, the result of record (run 20261120T233440Z-replay-8359cd)." loading="lazy">
+      </figure>
+      <div class="work-grid">
+        <div>
+          <h3>power-markets</h3>
+          <p>The price of electricity at the border between Québec and New York. power-markets forecasts and validates the hourly day-ahead and real-time price at the zone New York's grid operator (NYISO) names "H Q", and its congestion component, never using data that was not available at decision time. The plan, with the rule that decides whether a model is "better", was frozen before any replay of the held-out year, and the first replay is the result of record. The result: 3 of 10 model-target pairs beat their baseline, and no model beats the zero forecast of congestion. "No edge" is published as plainly as an edge would be. A monitor says when to stop trusting the forecast.</p>
+          <div class="links">
+            <a class="button" href="https://github.com/MrRolie/power-markets">The code on GitHub</a>
+            <a href="https://github.com/MrRolie/power-markets/blob/main/docs/report/report.en.md">The report</a>
+          </div>
+          <p class="note">Held-out year: November 2025 to October 2026. A second replay, allowed as a departure from the plan, is shown beside the first in the report. NYISO public data, not redistributed. Built with Claude Code under my direction.</p>
+        </div>
+        <ul class="facts">
+          <li><span class="n">3 of 10</span><span class="l">model-target pairs beat their baseline on the held-out year</span></li>
+          <li><span class="n">0</span><span class="l">models beat the zero forecast of congestion</span></li>
+          <li><span class="n">60 minutes</span><span class="l">minimum gap required between a file's archive stamp and the decision time</span></li>
         </ul>
       </div>
       <figure class="plate">
@@ -120,6 +139,27 @@
           <li><span class="n">1</span><span class="l">step uses an AI model; plain code and a person do the rest</span></li>
           <li><span class="n">0</span><span class="l">approvals the model can make</span></li>
           <li><span class="n">3</span><span class="l">outcomes tested end to end, with a stand-in for the AI step: approved, rejected, sent to a person</span></li>
+        </ul>
+      </div>
+      <figure class="plate">
+        <video controls preload="none" playsinline poster="/assets/img/seen-before-poster.webp" width="1080" height="1350" aria-label="Demo video of seen-before, about two minutes twenty, on-screen text in English, music without narration">
+          <source src="/assets/video/seen-before-showcase.mp4" type="video/mp4">
+        </video>
+      </figure>
+      <div class="work-grid">
+        <div>
+          <h3>seen-before</h3>
+          <p>Have we seen this issue before? At an AI convention, the pitch for finding past issues like a new one was to train a model on the old ones. I compared that with an AI agent that simply searches the old issues by keyword, as many times as it needs, on 124 real GitHub issues from three Microsoft open-source projects. The agent found the earlier issue a little more often, 71 times against 59. The margin is narrow: leave out 30 questions a bot had already flagged, and it's too close to call. The agent is also slower and costs more per answer. The project ships as a Claude Code plugin and a GitHub Action that flags a new issue that was already reported.</p>
+          <div class="links">
+            <a class="button" href="https://github.com/MrRolie/seen-before">The code on GitHub</a>
+            <a href="https://mrrolie.github.io/seen-before/showcase/">The animated comparison</a>
+          </div>
+          <p class="note">One experiment, with one model (Claude Sonnet 5.5) and 124 questions. Video music: 'Prism Tide' by Hartzmann on Uppbeat, licence code V9XRZ4P24VLWKLVH. Built with Claude Code under my direction.</p>
+        </div>
+        <ul class="facts">
+          <li><span class="n">71 vs 59</span><span class="l">times the right earlier issue was named first, the agent against the trained model, of 124</span></li>
+          <li><span class="n">66,747</span><span class="l">GitHub issues in the archive searched</span></li>
+          <li><span class="n">12.2 s vs 4.2 s</span><span class="l">median time per answer: the agent is slower</span></li>
         </ul>
       </div>
     </div>
