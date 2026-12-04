@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>power-markets · Monelo</title>
+<meta name="description" content="Le prix de l’électricité à la frontière entre le Québec et New York.">
+<link rel="preload" href="/assets/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/assets/logo/monelo-app-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><img src="/assets/logo/monelo-lockup-name.svg" alt="Monelo" width="225" height="44"></a>
+    <a class="lang" href="/en/" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap back-row">
+    <a class="back" href="/#realisations">← Retour à l’accueil</a>
+  </div>
+
+  <section class="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <h2 id="work-h">Réalisation</h2>
+      <figure class="plate">
+        <img src="/assets/img/power-markets/mae-t1.fr.svg" width="720" height="300" alt="Graphique : erreur absolue moyenne, mois par mois, de la prévision du prix du marché du jour précédent à la zone « H Q », de novembre 2025 à octobre 2026, pour la référence B0 et les modèles M1 et M2. M1 reste sous la référence chaque mois; l’erreur de M2 dépasse celle de la référence en janvier et février 2026. Tiré du premier rejeu de l’année réservée, celui qui fait foi (exécution 20261120T233440Z-replay-8359cd)." loading="lazy">
+      </figure>
+      <div class="work-grid">
+        <div>
+          <h3>power-markets</h3>
+          <p>Le prix de l’électricité à la frontière entre le Québec et New York. power-markets prévoit et valide le prix horaire du marché du jour précédent et du temps réel à la zone que l’opérateur du réseau de New York (NYISO) nomme « H Q », ainsi que sa composante de congestion, en n’admettant un fichier que s’il a été archivé au moins 60 minutes avant l’heure de décision. Le plan, avec la règle qui décide qu’un modèle est « meilleur », a été figé avant tout rejeu de l’année réservée, et c’est le premier rejeu qui fait foi. Résultat : 3 paires modèle-cible sur 10 battent leur référence, et aucun modèle ne bat la prévision zéro de la congestion. Un résultat sans gain sur la référence est publié aussi clairement qu’un gain. Un moniteur dit quand cesser de faire confiance à la prévision.</p>
+          <div class="links">
+            <a class="button" href="https://github.com/MrRolie/power-markets">Le code sur GitHub</a>
+            <a href="https://github.com/MrRolie/power-markets/blob/main/docs/report/report.fr.md">Le rapport</a>
+          </div>
+          <p class="note">Année réservée : novembre 2025 à octobre 2026. Un second rejeu, permis comme écart au plan, est montré à côté du premier dans le rapport. Données publiques de NYISO, non redistribuées. Construit avec Claude Code sous ma direction.</p>
+        </div>
+        <ul class="facts">
+          <li><span class="n">3 sur 10</span><span class="l">paires modèle-cible meilleures que leur référence sur l’année réservée</span></li>
+          <li><span class="n">0</span><span class="l">modèle meilleur que la prévision zéro de la congestion</span></li>
+          <li><span class="n">60 minutes</span><span class="l">d’avance exigée, au minimum, entre l’archivage d’un fichier et l’heure de décision</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Me joindre</h2>
+      <p>Pour discuter d’un projet ou d’un problème, écrivez-moi.</p>
+      <a class="mail-big" href="mailto:mikael.hp@monelomanagement.com?subject=Projet%20-%20">mikael.hp@monelomanagement.com</a>
+      <footer class="site-footer">
+        <img src="/assets/logo/monelo-lockup-name-reverse.svg" alt="Monelo" width="173" height="34">
+        <div>
+          <small>© 2026 Mikael Hillman-Pépin</small>
+          <small>Ce site n’utilise ni témoins (cookies) ni outil de suivi.</small>
+          <small>Site construit avec des agents d’IA sous ma direction. Chaque fichier publié a été vérifié, octet par octet, contre la version que j’ai approuvée.</small>
+        </div>
+      </footer>
+    </div>
+  </section>
+</main>
+</body>
+</html>

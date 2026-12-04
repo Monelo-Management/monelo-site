@@ -128,6 +128,26 @@ h3 { font-weight: 800; font-size: 1.35rem; color: var(--navy); margin: 0 0 10px;
 .links { display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: center; margin-top: 26px; }
 .links a:not(.button) { font-weight: 600; }
 .note { margin-top: 14px; font-size: 0.9rem; color: var(--slate); }
+.elsewhere { max-width: none; margin: 72px 0 0; padding-top: 28px; border-top: 1px solid var(--rule); font-weight: 600; }
+
+/* Showcases: sites made for invented businesses */
+.showcases { padding-top: clamp(8px, 2vw, 24px); }
+.sc-lead { margin-bottom: 34px; }
+.sc-lead p:first-child { font-size: clamp(1.15rem, 2.4vw, 1.45rem); line-height: 1.5; max-width: 40ch; }
+.sc-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 36px 28px; grid-template-columns: minmax(0, 1fr); }
+.sc-card a { display: block; text-decoration: none; color: var(--ink); }
+.sc-card img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border: 1px solid var(--navy); background: var(--mist); }
+.sc-card h3 { margin: 16px 0 2px; }
+.sc-card .sc-what { display: block; color: var(--slate); font-size: 0.98rem; }
+.sc-card .sc-path { display: block; margin-top: 6px; font-weight: 600; font-size: 0.85rem; color: var(--navy); text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+.sc-card a:hover h3, .sc-card a:hover .sc-path { color: var(--heritage); }
+@media (min-width: 641px) {
+  .sc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sc-card:first-child { grid-column: 1 / -1; }
+  .sc-card:first-child img { aspect-ratio: 16 / 8; }
+}
+@media (min-width: 1000px) { .sc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.approve { background: #FFF1D6; outline: 2px dashed #B45309; outline-offset: 2px; color: inherit; }
 
 /* How I work */
 .how p { font-size: clamp(1.15rem, 2.4vw, 1.45rem); line-height: 1.5; color: var(--ink); max-width: 40ch; margin: 0; }
@@ -162,3 +182,57 @@ h3 { font-weight: 800; font-size: 1.35rem; color: var(--navy); margin: 0 0 10px;
   .hero .wrap { order: 1; padding-bottom: 28px; }
   .hero-art { order: 2; position: static; width: 84%; max-width: none; height: 232px; margin: 6px 0 0 20%; }
 }
+
+/* Landing as a door (draft): offers, one proof, every project at a glance. New class names only; /en/ is untouched. */
+.offers { padding-top: clamp(8px, 2vw, 24px); }
+@media (max-width: 640px) { .offers { padding-top: 44px; } }
+.offer-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 28px 40px; grid-template-columns: minmax(0, 1fr); }
+.offer-list li { border-top: 2px solid var(--navy); padding-top: 18px; }
+.offer-list h3 { font-size: 1.2rem; line-height: 1.3; margin: 0 0 10px; }
+.offer-list p { margin: 0; color: var(--slate); }
+@media (min-width: 860px) { .offer-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.proof { background: var(--mist); }
+.case { margin: 0; max-width: 46rem; border-left: 3px solid var(--heritage); padding-left: clamp(18px, 3vw, 32px); }
+.case p { margin: 0; font-weight: 600; color: var(--navy); font-size: clamp(1.15rem, 2.3vw, 1.45rem); line-height: 1.5; max-width: none; }
+
+.pj-block + .pj-block { margin-top: clamp(28px, 4vw, 44px); }
+.pj-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; margin-bottom: 14px; }
+.pj-head h3 { margin: 0; font-size: 1.15rem; }
+.pj-head p { margin: 0; font-size: 0.9rem; color: var(--slate); }
+/* A swipe row: CSS scroll-snap, no script. Full-bleed inside .wrap so the next card is visibly cut at the edge. */
+.pj-row {
+  list-style: none; display: flex; gap: 16px; margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 16px;
+  overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); overscroll-behavior-x: contain;
+  scrollbar-width: thin; scrollbar-color: var(--steel) transparent;
+}
+.pj-row:focus-visible { outline: 3px solid var(--heritage); outline-offset: -3px; }
+@media (prefers-reduced-motion: no-preference) { .pj-row { scroll-behavior: smooth; } }
+.pj-card { flex: 0 0 64%; scroll-snap-align: start; }
+@media (min-width: 760px) { .pj-card { flex-basis: calc((100% - 2 * 20px) / 2.4); } .pj-row { gap: 20px; } }
+@media (min-width: 1080px) { .pj-card { flex-basis: calc((100% - 3 * 22px) / 4); } .pj-row { gap: 22px; } }
+.pj-card a { display: block; height: 100%; text-decoration: none; color: var(--ink); }
+.pj-card img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border: 1px solid var(--navy); background: var(--mist); }
+.pj-card img.pj-chart { object-fit: contain; object-position: center; background: var(--white); padding: 6px; }
+.pj-card h4 { font-weight: 800; font-size: 1rem; line-height: 1.3; color: var(--navy); margin: 10px 0 3px; overflow-wrap: anywhere; }
+.pj-line { display: block; font-size: 0.88rem; line-height: 1.45; color: var(--slate); }
+.pj-card a:hover h4 { color: var(--heritage); }
+.pj-card a:hover img { border-color: var(--heritage); }
+.projects .elsewhere { margin-top: 36px; }
+.band + .how { padding-top: clamp(48px, 6.5vw, 88px); }
+.projects ~ .band p { font-size: clamp(1.35rem, 3.4vw, 2.2rem); max-width: 26ch; }
+.sc-card[id] { scroll-margin-top: 24px; }
+
+.back-row { padding-top: 4px; }
+.back-row + .showcases { padding-top: clamp(28px, 3.5vw, 44px); }
+.back { font-weight: 600; font-size: 0.95rem; }
+
+/* /vitrines/: both styles of a showcase, switched without script (two radios, labels as plain links) */
+.sc-pair { position: relative; }
+.sc-sw { position: absolute; top: 0; left: 0; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+.sc-sw-e:checked ~ .sc-f, .sc-sw-f:checked ~ .sc-e { display: none; }
+.sc-switch { margin: 12px 0 0; font-size: 0.9rem; font-weight: 600; color: var(--slate); max-width: none; }
+.sc-switch label { cursor: pointer; color: var(--navy); text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+.sc-switch label:hover { color: var(--heritage); }
+.sc-sw-e:checked ~ .sc-switch label[for$="-e"], .sc-sw-f:checked ~ .sc-switch label[for$="-f"] { color: var(--ink); text-decoration: none; cursor: default; }
+.sc-sw:focus-visible ~ .sc-switch { outline: 3px solid var(--heritage); outline-offset: 3px; }

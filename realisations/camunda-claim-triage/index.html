@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>camunda-claim-triage · Monelo</title>
+<meta name="description" content="Quand un modèle d’IA lit une réclamation d’assurance, qui décide?">
+<link rel="preload" href="/assets/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/assets/logo/monelo-app-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><img src="/assets/logo/monelo-lockup-name.svg" alt="Monelo" width="225" height="44"></a>
+    <a class="lang" href="/en/" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap back-row">
+    <a class="back" href="/#realisations">← Retour à l’accueil</a>
+  </div>
+
+  <section class="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <h2 id="work-h">Réalisation</h2>
+      <figure class="plate">
+        <video controls preload="none" playsinline poster="/assets/img/camunda-claim-triage-poster.webp" width="1080" height="1080" aria-label="Vidéo de démonstration de camunda-claim-triage, environ deux minutes, en anglais avec sous-titres en anglais">
+          <source src="/assets/video/camunda-claim-triage-showcase.mp4" type="video/mp4">
+          <track kind="captions" src="/assets/video/captions.vtt" srclang="en" label="English">
+        </video>
+        <figcaption class="plate-cap">(vidéo en anglais)</figcaption>
+      </figure>
+      <div class="work-grid">
+        <div>
+          <h3>camunda-claim-triage</h3>
+          <p>Quand un modèle d’IA lit une réclamation d’assurance, qui décide? Ici, une personne. La réclamation arrive en texte libre; le modèle en extrait les détails, un code ordinaire les vérifie, et une personne approuve ou refuse avant que quoi que ce soit soit payé ou envoyé. Dans la vidéo, une réclamation cache une instruction qui demande 50&nbsp;000 et sa propre approbation. Le modèle inscrit 640, note qu’il a ignoré l’instruction, et n’a de toute façon aucun pouvoir d’approuver.</p>
+          <div class="links">
+            <a class="button" href="https://github.com/MrRolie/camunda-claim-triage">Le code sur GitHub</a>
+            <a href="https://github.com/MrRolie/camunda-claim-triage/blob/main/docs/claim-triage.svg" lang="en">Le diagramme du processus (en anglais)</a>
+          </div>
+          <p class="note">Une démonstration sur des réclamations synthétiques, construite sur Camunda 8. Construit avec Claude Code sous ma direction.</p>
+        </div>
+        <ul class="facts">
+          <li><span class="n">1</span><span class="l">étape fait appel à un modèle d’IA; un code ordinaire et une personne font le reste</span></li>
+          <li><span class="n">0</span><span class="l">approbation possible par le modèle</span></li>
+          <li><span class="n">3</span><span class="l">issues testées de bout en bout, avec un substitut à l’étape d’IA : approuvée, refusée, confiée à une personne</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Me joindre</h2>
+      <p>Pour discuter d’un projet ou d’un problème, écrivez-moi.</p>
+      <a class="mail-big" href="mailto:mikael.hp@monelomanagement.com?subject=Projet%20-%20">mikael.hp@monelomanagement.com</a>
+      <footer class="site-footer">
+        <img src="/assets/logo/monelo-lockup-name-reverse.svg" alt="Monelo" width="173" height="34">
+        <div>
+          <small>© 2026 Mikael Hillman-Pépin</small>
+          <small>Ce site n’utilise ni témoins (cookies) ni outil de suivi.</small>
+          <small>Site construit avec des agents d’IA sous ma direction. Chaque fichier publié a été vérifié, octet par octet, contre la version que j’ai approuvée.</small>
+        </div>
+      </footer>
+    </div>
+  </section>
+</main>
+</body>
+</html>

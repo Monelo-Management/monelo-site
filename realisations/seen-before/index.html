@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>seen-before · Monelo</title>
+<meta name="description" content="Avons-nous déjà vu ce problème?">
+<link rel="preload" href="/assets/fonts/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/assets/logo/monelo-app-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/"><img src="/assets/logo/monelo-lockup-name.svg" alt="Monelo" width="225" height="44"></a>
+    <a class="lang" href="/en/" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap back-row">
+    <a class="back" href="/#realisations">← Retour à l’accueil</a>
+  </div>
+
+  <section class="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <h2 id="work-h">Réalisation</h2>
+      <figure class="plate">
+        <video controls preload="none" playsinline poster="/assets/img/seen-before-poster.webp" width="1080" height="1350" aria-label="Vidéo de démonstration de seen-before, environ deux minutes vingt, texte à l’écran en anglais, musique sans narration">
+          <source src="/assets/video/seen-before-showcase.mp4" type="video/mp4">
+        </video>
+        <figcaption class="plate-cap">(vidéo en anglais)</figcaption>
+      </figure>
+      <div class="work-grid">
+        <div>
+          <h3>seen-before</h3>
+          <p>Avons-nous déjà vu ce problème? À un congrès sur l’IA, pour retrouver d’anciens signalements semblables à un nouveau, la solution proposée était d’entraîner un modèle sur les anciens. J’ai comparé cette approche à un agent d’IA qui cherche simplement dans les anciens signalements par mots-clés, autant de fois qu’il le faut, sur 124 vrais signalements GitHub de trois projets libres de Microsoft. L’agent a retrouvé le signalement antérieur un peu plus souvent, 71 fois contre 59. L’écart est mince : laissez de côté 30 questions qu’un robot avait déjà repérées, et l’on ne peut plus trancher. L’agent est aussi plus lent et coûte plus cher par réponse. Le projet est livré en module pour Claude Code et en GitHub Action, qui signale un nouveau problème déjà rapporté.</p>
+          <div class="links">
+            <a class="button" href="https://github.com/MrRolie/seen-before">Le code sur GitHub</a>
+            <a href="https://mrrolie.github.io/seen-before/showcase/" lang="en">La comparaison animée (en anglais)</a>
+          </div>
+          <p class="note">Une expérience avec un seul modèle (Claude Sonnet 5.5) et 124 questions. Musique de la vidéo : « Prism Tide » de Hartzmann sur Uppbeat, code de licence V9XRZ4P24VLWKLVH. Construit avec Claude Code sous ma direction.</p>
+        </div>
+        <ul class="facts">
+          <li><span class="n">71 contre 59</span><span class="l">fois où le bon signalement antérieur est nommé en premier, l’agent contre le modèle entraîné, sur 124</span></li>
+          <li><span class="n">66 747</span><span class="l">signalements GitHub dans l’archive fouillée</span></li>
+          <li><span class="n">12,2 s contre 4,2 s</span><span class="l">temps médian par réponse : l’agent est plus lent</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Me joindre</h2>
+      <p>Pour discuter d’un projet ou d’un problème, écrivez-moi.</p>
+      <a class="mail-big" href="mailto:mikael.hp@monelomanagement.com?subject=Projet%20-%20">mikael.hp@monelomanagement.com</a>
+      <footer class="site-footer">
+        <img src="/assets/logo/monelo-lockup-name-reverse.svg" alt="Monelo" width="173" height="34">
+        <div>
+          <small>© 2026 Mikael Hillman-Pépin</small>
+          <small>Ce site n’utilise ni témoins (cookies) ni outil de suivi.</small>
+          <small>Site construit avec des agents d’IA sous ma direction. Chaque fichier publié a été vérifié, octet par octet, contre la version que j’ai approuvée.</small>
+        </div>
+      </footer>
+    </div>
+  </section>
+</main>
+</body>
+</html>
